@@ -447,8 +447,8 @@ $( [ ${FAILS} = 0 ] && echo " Ookla Speedtest Server is installed and running." 
   IPv6:      ${PUB6:-none}
 
   Next:
-  1) Test it from the internet: https://www.ookla.com/host
-     -> Server Tester -> enter  ${DOMAIN}:8080
+  1) Test it from the internet: https://www.speedtest.net/host-tester
+     -> enter  ${DOMAIN}:8080
      Every check must say PASSED (the IPv6 checks only with an AAAA record).
   2) Register the server with Ookla (Host a Server) using the HOST NAME
      ${DOMAIN}:8080 - never the IP address.
@@ -462,6 +462,6 @@ $( [ ${FAILS} = 0 ] && echo " Ookla Speedtest Server is installed and running." 
 ======================================================================
 SUMMARY
 echo
-b "LAST STEP: open  https://www.ookla.com/host  -> Server Tester"
+b "LAST STEP: open  https://www.speedtest.net/host-tester"
 b "           enter  ${DOMAIN}:8080   -> every check must say PASSED."
 echo

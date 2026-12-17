@@ -127,7 +127,7 @@ sudo certbot renew --dry-run --no-random-sleep-on-renew            # all simulat
 ```
 
 ## Test and register
-1. https://www.ookla.com/host -> **Server Tester** -> enter `speedtest.example.com:8080`. Every check must say PASSED (the IPv6 checks only with an AAAA record).
+1. https://www.speedtest.net/host-tester -> enter `speedtest.example.com:8080`. Every check must say PASSED (the IPv6 checks only with an AAAA record).
 2. Register the server with Ookla using the **host name** `speedtest.example.com:8080`, never the IP address.
 
 Official guide: https://support.ookla.com/hc/en-us/articles/44460678818193-OoklaServer-Installation-Linux-Unix
